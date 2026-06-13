@@ -1,4 +1,4 @@
-This project is setup as specified and the configurations for the disaster responder are done in the config file "RESPONDER_CLASS=solution.<name>" <br>
+This project is setup as an intelliJ project and the configurations for the disaster responder are specified in the config file "RESPONDER_CLASS=solution.<name>" <br>
 The configurations mentioned in the report corresond with the folowing class names><br>
 <ul>
   <li>
